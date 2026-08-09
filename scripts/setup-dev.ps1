@@ -33,6 +33,5 @@ function Invoke-Pip {
     }
 }
 
-Invoke-Pip install --index-url https://pypi.org/simple --upgrade pip
-Invoke-Pip install --index-url https://pypi.org/simple keyring artifacts-keyring
+Invoke-Pip install --upgrade pip
 Invoke-Pip install --editable ".[dev]"
